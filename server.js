@@ -32,7 +32,7 @@ const MODEL_MAPPING = {
   'nemotron-3': 'nvidia/nemotron-3-ultra-550b-a55b',
   'step-5-preview': 'stepfun-ai/step-5-preview',
   'deepseek-v4.1-flash': 'deepseek-ai/deepseek-v4.1-flash',
-  'gpt-4o': 'deepseek-ai/deepseek-v3.1',
+  'nemotron-3.5-super-vl-120b-a12b': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'glm-5.3-flash': 'z-ai/glm-5.3-flash',
   'qwen4-35b-a3b': 'qwen/qwen4-35b-a3b',
   'gemini-pro': 'moonshotai/kimi-k2.5',
